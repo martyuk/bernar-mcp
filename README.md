@@ -7,6 +7,20 @@ Remote MCP server for safe, human-confirmed social publishing to **TikTok**, **I
 - **Website:** [https://bernar.xyz](https://bernar.xyz)
 - **Access:** Free beta — connect up to **6 social accounts** per Bernar profile across TikTok, Instagram, and YouTube.
 
+![Bernar MCP: One AI chat. Three platforms.](media/00-cover.png)
+
+<details>
+<summary>See how Bernar works: approval, views and free beta</summary>
+
+![Review and approve what goes live.](media/02-approval.png)
+
+![Compare views across connected social accounts.](media/06-views.png)
+
+![Six accounts in one chat, free during beta.](media/10-beta.png)
+
+</details>
+
+
 ---
 
 ## Why Bernar
